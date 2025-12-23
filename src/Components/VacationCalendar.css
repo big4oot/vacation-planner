@@ -1,0 +1,171 @@
+.vacation-calendar {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f5f7fa;
+  border-radius: 10px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 20px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header-top h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.remaining-days {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.remaining-label {
+  display: block;
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 2px;
+}
+
+.remaining-value {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.remaining-value.negative {
+  color: #ff6b6b;
+}
+
+.selected-range {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.selected-range h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.range-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.range-details p {
+  margin: 0;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.range-details strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.clear-button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.clear-button:hover {
+  background-color: #ff5252;
+}
+
+.calendar-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Стилизация календаря */
+.rbc-calendar {
+  font-family: inherit;
+}
+
+.rbc-toolbar {
+  margin-bottom: 20px;
+}
+
+.rbc-toolbar button {
+  color: #667eea;
+  border: 1px solid #667eea;
+  background: white;
+}
+
+.rbc-toolbar button.rbc-active {
+  background-color: #667eea;
+  color: white;
+}
+
+.rbc-today {
+  background-color: rgba(102, 126, 234, 0.1) !important;
+}
+
+.rbc-selected {
+  background-color: rgba(102, 126, 234, 0.3) !important;
+}
+
+.rbc-off-range-bg {
+  background-color: #f8f9fa;
+}
+
+.rbc-event {
+  background-color: #667eea;
+}
+
+.rbc-event:hover {
+  background-color: #5a67d8;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .vacation-calendar {
+    padding: 10px;
+  }
+  
+  .header-top {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .range-details {
+    grid-template-columns: 1fr;
+  }
+  
+  .calendar-container {
+    padding: 10px;
+  }
+}
